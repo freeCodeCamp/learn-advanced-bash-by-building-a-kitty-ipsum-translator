@@ -54,7 +54,7 @@ Take a look at the file again. The output of `echo hello bash` was added to it. 
 
 ### 50.1
 
-Take a look at the file. It was overwritten with the output of the command. Enter `> stdout.txt` in the terminal to redirect nothing into the file. Effectively, emptying it.
+Take a look at the file. It was overwritten with the output of the command. Enter `> stdout.txt` in the terminal to redirect nothing into the file. This effectively empties it.
 
 #### HINTS
 
@@ -86,7 +86,7 @@ Enter the same command, but try to redirect the output to `stderr.txt` using `>`
 
 ### 80.1
 
-There’s two types of output, `stdout` (standard out) for when a command is successful, and `stderr` (standard error) for when it’s not. Both of these will print to the terminal by default. `bad_command` was not a valid command, so it printed to `stderr`. You can redirect `stderr` with `2>`. Enter the same command but redirect `stderr` to `stderr.txt`
+There are two types of output, `stdout` (standard out) for when a command is successful, and `stderr` (standard error) for when it’s not. Both of these will print to the terminal by default. `bad_command` was not a valid command, so it printed to `stderr`. You can redirect `stderr` with `2>`. Enter the same command, but redirect `stderr` to `stderr.txt`.
 
 #### HINTS
 
@@ -98,7 +98,7 @@ There’s two types of output, `stdout` (standard out) for when a command is suc
 
 ### 90.1
 
-Take a look at the `stderr.txt` file. The error was redirected to the file and nothing printed in the terminal. You used `2>` to redirect `stderr`. Similarily, you can use `1>` to redirect `stdout`. Enter `echo hello bash` again and use it to redirect `stdout` to the `stdout.txt` file.
+Take a look at the `stderr.txt` file. The error was redirected to the file and nothing printed in the terminal. You used `2>` to redirect `stderr`. Similarly, you can use `1>` to redirect `stdout`. Enter `echo hello bash` again and use it to redirect `stdout` to the `stdout.txt` file.
 
 #### HINTS
 
@@ -235,7 +235,7 @@ It worked, but it doesn't look like it. When you used the pipe (`|`) to set the 
 
 ### 185.1
 
-`cat` can take a filename as an argument. Use it again with your `name.txt` file as an arguement to print the contents of the file.
+`cat` can take a filename as an argument. Use it again with your `name.txt` file as an argument to print the contents of the file.
 
 #### HINTS
 
@@ -247,7 +247,7 @@ It worked, but it doesn't look like it. When you used the pipe (`|`) to set the 
 
 ### 190.1
 
-Enter the same command but use redirection to set the `stdin` to `name.txt`
+Enter the same command, but use redirection to set `stdin` to `name.txt`.
 
 #### HINTS
 
@@ -297,11 +297,11 @@ Give your new script executable permissions with the `chmod` command and the `+x
 
 ### 230.1
 
-This will be a very simple script with only a few commands. At the top of file, add a shebang that looks like this: `#!/bin/bash`.
+This will be a very simple script with only a few commands. At the top of the file, add a shebang that looks like this: `#!/bin/bash`.
 
 #### HINTS
 
-- Add the suggestion at the top of the `script.sh` file
+- Add the shebang at the top of the `script.sh` file
 - Add `#!/bin/bash` at the top of the `script.sh` file
 
 ## 240. Add read NAME
@@ -312,7 +312,7 @@ Below the shebang, add a `read` command that reads input into a `NAME` variable.
 
 #### HINTS
 
-- Add the suggestion to the bottom of the `script.sh` file
+- Add the command to the bottom of the `script.sh` file
 - Add `read NAME` to the bottom of the `script.sh` file
 
 ## 250. Add echo Hello $NAME
@@ -323,7 +323,7 @@ Below that, use `echo` to print `Hello <name>` using the variable.
 
 #### HINTS
 
-- Add the suggestion to the bottom of the `script.sh` file
+- Add the command to the bottom of the `script.sh` file
 - Here's an example: `echo Hello <VARIABLE>`
 - You can use a variable like this: `$<VARIABLE>`
 - Use the `NAME` variable
@@ -337,7 +337,7 @@ One more thing. Add `bad_command` at the bottom of the file.
 
 #### HINTS
 
-- Add the suggestion to the bottom of the `script.sh` file
+- Add the command to the bottom of the `script.sh` file
 - Add `bad_command` to the bottom of the `script.sh` file
 
 ## 264. ./script.sh
@@ -380,12 +380,12 @@ You input your name, and your script output the result of the two commands. Run 
 
 ### 280.1
 
-It didn't ask for input this time because you gave it input with the pipe. The two types of output were printed in the terminal. Run the same command but redirect `stderr` output to the `stderr.txt`
+It didn't ask for input this time because you gave it input with the pipe. The two types of output were printed in the terminal. Run the same command, but redirect `stderr` to `stderr.txt`.
 
 #### HINTS
 
 - The previous command was `echo <your_name> | ./script.sh`
-- You can redirect `sterr` output with `2>`
+- You can redirect `stderr` output with `2>`
 - Here's an example: `<previous_command> 2> <filename>`
 - Enter `echo <your_name> | ./script.sh 2> stderr.txt`
 
@@ -423,7 +423,7 @@ Excellent. Run the same command, but redirect the `stderr` to `stderr.txt`.
 #### HINTS
 
 - The previous command was `./script.sh < name.txt`
-- You can redirect `sterr` output with `2>`
+- You can redirect `stderr` output with `2>`
 - Here's an example: `<previous_command> 2> <filename>`
 - Enter `./script.sh < name.txt 2> stderr.txt`
 
@@ -775,7 +775,7 @@ It doesn't look like that's an option. But there is a `-o` flag that says it wil
 
 ### 590.1
 
-That gave you each match on it's own line. You can use the `wc` command again to get a count of the lines to find out how many matches there are. Pipe the output of the last command into the `wc` command and use the flag for showing the line count.
+That gave you each match on its own line. You can use the `wc` command again to get a count of the lines to find out how many matches there are. Pipe the output of the last command into the `wc` command and use the flag for showing the line count.
 
 #### HINTS
 
@@ -1348,7 +1348,7 @@ Use `grep` and `wc` in the terminal to append the suggested info to `kitty_info.
 - Enter the commands one at a time to see the output first
 - Here's an example: `<command_1> | <command_2> >> kitty_info.txt`
 - You want to use `grep` to get the matches for `cat[a-z]*`
-- Add the `-o` flag to `grep` to put each match on it's own line
+- Add the `-o` flag to `grep` to put each match on its own line
 - Pipe the `grep` results into the `wc` command
 - Add the `-l` flag to the `wc` to count the lines
 - Append the results of that to the file with `>> kitty_info.txt`
@@ -1393,7 +1393,7 @@ Use `grep` and `sed` in the terminal to append the suggested numbers to the `kit
 
 ### 1010.1
 
-:sunglasses: :sunglasses: :sunglasses: :sunglasses: The `kitty_info` file is done and it has some information about the two ipsum files. Next, you will create a small script to translate both them into doggy ipsum. It will be as simple as replacing all the cat references with similar words for dogs. In the terminal, use `touch` to create `translate.sh`.
+:sunglasses: :sunglasses: :sunglasses: :sunglasses: The `kitty_info` file is done and it has some information about the two ipsum files. Next, you will create a small script to translate both of them into doggy ipsum. It will be as simple as replacing all the cat references with similar words for dogs. In the terminal, use `touch` to create `translate.sh`.
 
 #### HINTS
 
@@ -1421,7 +1421,7 @@ Add a shebang to the script that uses `bash` like you did for the other script y
 #### HINTS
 
 - The shebang for bash is `#!/bin/bash`
-- Add the suggestion at the top of the `translate.sh` file
+- Add the shebang at the top of the `translate.sh` file
 - Add `#!/bin/bash` at the top of the `translate.sh` file
 
 ## 1040. Add cat $1
@@ -1433,8 +1433,8 @@ The script will take a file as input that can be passed as an argument or read f
 #### HINTS
 
 - Here's an example: `cat <first_argument>`
-- You can access an arguement with `$<argument_number>`
-- Access the arguement with `$1`
+- You can access an argument with `$<argument_number>`
+- Access the argument with `$1`
 - Add `cat $1` below the shebang in your `translate.sh` file
 
 ## 1050. ./translate.sh kitty_1
@@ -1493,7 +1493,7 @@ cat $1 | sed 's/catnip/dogchow/'
 
 ### 1090.1
 
-Run the script passing the first kitty ipsum file as a argument to see if it's working.
+Run the script passing the first kitty ipsum file as an argument to see if it's working.
 
 #### HINTS
 
@@ -1505,7 +1505,7 @@ Run the script passing the first kitty ipsum file as a argument to see if it's w
 
 ### 1100.1
 
-If you look, you can find `dogchow` in there so it's probably working. To make sure pipe the results of that into a `grep` command that searches for `dogchow`. Output the results in color.
+If you look, you can find `dogchow` in there so it's probably working. To make sure, pipe the results of that into a `grep` command that searches for `dogchow`. Output the results in color.
 
 #### HINTS
 
@@ -1519,7 +1519,7 @@ If you look, you can find `dogchow` in there so it's probably working. To make s
 
 ### 1110.1
 
-It's showing three places `catnip` was replaced with `dogchow`. To make sure you got them all, enter the previous command and search for `catnip` instead.
+It shows three instances where `catnip` was replaced with `dogchow`. To make sure you got them all, enter the previous command and search for `catnip` instead.
 
 #### HINTS
 
@@ -1648,7 +1648,7 @@ It worked, but `woofzer` doesn't sound quite right. Change your `sed` pattern th
 
 #### HINTS
 
-- The last `sed` pattern in you scrip should be `s/meow|meowzer/woof/`
+- The last `sed` pattern in your script should be `s/meow|meowzer/woof/`
 - And you should add the `-E` flag to the `sed` command
 - Your `translate.sh` file should look like this:
 ```sh
@@ -1784,5 +1784,5 @@ Lastly, view the `diff` of the two files in color again.
 - Here's the example again: `diff <file_1> <file_2>`
 - Don't forget the flag to show the colors
 - It's the `--color` flag
-- You previosly entered `diff --color kitty_ipsum_1.txt doggy_ipsum_1.txt`
+- You previously entered `diff --color kitty_ipsum_1.txt doggy_ipsum_1.txt`
 - Enter `diff --color kitty_ipsum_2.txt doggy_ipsum_2.txt` in the terminal
