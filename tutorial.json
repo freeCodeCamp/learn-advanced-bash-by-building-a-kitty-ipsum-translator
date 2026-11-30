@@ -173,7 +173,7 @@
               "2e2a11b996d8083770a528587c9b03ece1c4ce6f"
             ]
           },
-          "content": "Take a look at the file. It was overwritten with the output of the command. Enter `> stdout.txt` in the terminal to redirect nothing into the file. Effectively, emptying it.",
+          "content": "Take a look at the file. It was overwritten with the output of the command. Enter `> stdout.txt` in the terminal to redirect nothing into the file. This effectively empties it.",
           "hints": [
             "Enter `> stdout.txt` in the terminal"
           ]
@@ -244,7 +244,7 @@
               "6b2e985f3a7b8175643446cb52f9609e673e3157"
             ]
           },
-          "content": "There’s two types of output, `stdout` (standard out) for when a command is successful, and `stderr` (standard error) for when it’s not. Both of these will print to the terminal by default. `bad_command` was not a valid command, so it printed to `stderr`. You can redirect `stderr` with `2>`. Enter the same command but redirect `stderr` to `stderr.txt`",
+          "content": "There are two types of output, `stdout` (standard out) for when a command is successful, and `stderr` (standard error) for when it’s not. Both of these will print to the terminal by default. `bad_command` was not a valid command, so it printed to `stderr`. You can redirect `stderr` with `2>`. Enter the same command, but redirect `stderr` to `stderr.txt`.",
           "hints": [
             "Here's an example: `<command> 2> <filename>`",
             "Make sure to use `stderr.txt` as the filename",
@@ -269,7 +269,7 @@
               "5f15833f20b5b48620e399f6e7ce0fad6f615ec0"
             ]
           },
-          "content": "Take a look at the `stderr.txt` file. The error was redirected to the file and nothing printed in the terminal. You used `2>` to redirect `stderr`. Similarily, you can use `1>` to redirect `stdout`. Enter `echo hello bash` again and use it to redirect `stdout` to the `stdout.txt` file.",
+          "content": "Take a look at the `stderr.txt` file. The error was redirected to the file and nothing printed in the terminal. You used `2>` to redirect `stderr`. Similarly, you can use `1>` to redirect `stdout`. Enter `echo hello bash` again and use it to redirect `stdout` to the `stdout.txt` file.",
           "hints": [
             "Make sure to use `1>` to redirect `stdout`",
             "Make sure it's redirected to `stdout.txt`",
@@ -562,7 +562,7 @@
               "fb0626731f1c0252f15daf52d0b619d380b08fda"
             ]
           },
-          "content": "`cat` can take a filename as an argument. Use it again with your `name.txt` file as an arguement to print the contents of the file.",
+          "content": "`cat` can take a filename as an argument. Use it again with your `name.txt` file as an argument to print the contents of the file.",
           "hints": [
             "Here's an example: `cat <filename>`",
             "Use the `name.txt` file",
@@ -587,7 +587,7 @@
               "24c66e814b5e165c61912963db915cf2c098f532"
             ]
           },
-          "content": "Enter the same command but use redirection to set the `stdin` to `name.txt`",
+          "content": "Enter the same command, but use redirection to set `stdin` to `name.txt`.",
           "hints": [
             "Use `<` to redirect input",
             "Here's an example `<command> < <filename>`",
@@ -689,9 +689,9 @@
               "0d9d746c5e8a180a2dace99a3b4ce7b7a11e3b63"
             ]
           },
-          "content": "This will be a very simple script with only a few commands. At the top of file, add a shebang that looks like this: `#!/bin/bash`.",
+          "content": "This will be a very simple script with only a few commands. At the top of the file, add a shebang that looks like this: `#!/bin/bash`.",
           "hints": [
-            "Add the suggestion at the top of the `script.sh` file",
+            "Add the shebang at the top of the `script.sh` file",
             "Add `#!/bin/bash` at the top of the `script.sh` file"
           ]
         }
@@ -715,7 +715,7 @@
           },
           "content": "Below the shebang, add a `read` command that reads input into a `NAME` variable.",
           "hints": [
-            "Add the suggestion to the bottom of the `script.sh` file",
+            "Add the command to the bottom of the `script.sh` file",
             "Add `read NAME` to the bottom of the `script.sh` file"
           ]
         }
@@ -739,7 +739,7 @@
           },
           "content": "Below that, use `echo` to print `Hello <name>` using the variable.",
           "hints": [
-            "Add the suggestion to the bottom of the `script.sh` file",
+            "Add the command to the bottom of the `script.sh` file",
             "Here's an example: `echo Hello <VARIABLE>`",
             "You can use a variable like this: `$<VARIABLE>`",
             "Use the `NAME` variable",
@@ -766,7 +766,7 @@
           },
           "content": "One more thing. Add `bad_command` at the bottom of the file.",
           "hints": [
-            "Add the suggestion to the bottom of the `script.sh` file",
+            "Add the command to the bottom of the `script.sh` file",
             "Add `bad_command` to the bottom of the `script.sh` file"
           ]
         }
@@ -863,10 +863,10 @@
               "844da26086722342f290ba6dd1028884a9868f33"
             ]
           },
-          "content": "It didn't ask for input this time because you gave it input with the pipe. The two types of output were printed in the terminal. Run the same command but redirect `stderr` output to the `stderr.txt`",
+          "content": "It didn't ask for input this time because you gave it input with the pipe. The two types of output were printed in the terminal. Run the same command, but redirect `stderr` to `stderr.txt`.",
           "hints": [
             "The previous command was `echo <your_name> | ./script.sh`",
-            "You can redirect `sterr` output with `2>`",
+            "You can redirect `stderr` output with `2>`",
             "Here's an example: `<previous_command> 2> <filename>`",
             "Enter `echo <your_name> | ./script.sh 2> stderr.txt`"
           ]
@@ -943,7 +943,7 @@
           "content": "Excellent. Run the same command, but redirect the `stderr` to `stderr.txt`.",
           "hints": [
             "The previous command was `./script.sh < name.txt`",
-            "You can redirect `sterr` output with `2>`",
+            "You can redirect `stderr` output with `2>`",
             "Here's an example: `<previous_command> 2> <filename>`",
             "Enter `./script.sh < name.txt 2> stderr.txt`"
           ]
@@ -1674,7 +1674,7 @@
               "f34565bdaa5e63ac1b91d5e4237f2b7015b8612e"
             ]
           },
-          "content": "That gave you each match on it's own line. You can use the `wc` command again to get a count of the lines to find out how many matches there are. Pipe the output of the last command into the `wc` command and use the flag for showing the line count.",
+          "content": "That gave you each match on its own line. You can use the `wc` command again to get a count of the lines to find out how many matches there are. Pipe the output of the last command into the `wc` command and use the flag for showing the line count.",
           "hints": [
             "The last command was `grep -o 'meow[a-z]*' kitty_ipsum_1.txt`",
             "Here's an example: `<command_1> | <command_2>`",
@@ -2804,7 +2804,7 @@
             "Enter the commands one at a time to see the output first",
             "Here's an example: `<command_1> | <command_2> >> kitty_info.txt`",
             "You want to use `grep` to get the matches for `cat[a-z]*`",
-            "Add the `-o` flag to `grep` to put each match on it's own line",
+            "Add the `-o` flag to `grep` to put each match on its own line",
             "Pipe the `grep` results into the `wc` command",
             "Add the `-l` flag to the `wc` to count the lines",
             "Append the results of that to the file with `>> kitty_info.txt`",
@@ -2890,7 +2890,7 @@
               "1b9fecaec8957102b4e7db0627ae98862ce9504f"
             ]
           },
-          "content": ":sunglasses: :sunglasses: :sunglasses: :sunglasses: The `kitty_info` file is done and it has some information about the two ipsum files. Next, you will create a small script to translate both them into doggy ipsum. It will be as simple as replacing all the cat references with similar words for dogs. In the terminal, use `touch` to create `translate.sh`.",
+          "content": ":sunglasses: :sunglasses: :sunglasses: :sunglasses: The `kitty_info` file is done and it has some information about the two ipsum files. Next, you will create a small script to translate both of them into doggy ipsum. It will be as simple as replacing all the cat references with similar words for dogs. In the terminal, use `touch` to create `translate.sh`.",
           "hints": [
             "Here's an example: `touch <filename>`",
             "Enter `touch translate.sh` in the terminal",
@@ -2942,7 +2942,7 @@
           "content": "Add a shebang to the script that uses `bash` like you did for the other script you made.",
           "hints": [
             "The shebang for bash is `#!/bin/bash`",
-            "Add the suggestion at the top of the `translate.sh` file",
+            "Add the shebang at the top of the `translate.sh` file",
             "Add `#!/bin/bash` at the top of the `translate.sh` file"
           ]
         }
@@ -2967,8 +2967,8 @@
           "content": "The script will take a file as input that can be passed as an argument or read from `stdin`. Below the shebang, use `cat` to print the content of the first argument passed to the script.",
           "hints": [
             "Here's an example: `cat <first_argument>`",
-            "You can access an arguement with `$<argument_number>`",
-            "Access the arguement with `$1`",
+            "You can access an argument with `$<argument_number>`",
+            "Access the argument with `$1`",
             "Add `cat $1` below the shebang in your `translate.sh` file"
           ]
         }
@@ -3089,7 +3089,7 @@
               "d4c28b82fc4e57f6591029742fee8a17bf8cb8a2"
             ]
           },
-          "content": "Run the script passing the first kitty ipsum file as a argument to see if it's working.",
+          "content": "Run the script passing the first kitty ipsum file as an argument to see if it's working.",
           "hints": [
             "Here's an example: `<command> <argument>`",
             "Use the `kitty_ipsum_1.txt` file as the argument",
@@ -3114,7 +3114,7 @@
               "6c322f6e2379ceac7c3a04d5666e07a153cc5bd7"
             ]
           },
-          "content": "If you look, you can find `dogchow` in there so it's probably working. To make sure pipe the results of that into a `grep` command that searches for `dogchow`. Output the results in color.",
+          "content": "If you look, you can find `dogchow` in there so it's probably working. To make sure, pipe the results of that into a `grep` command that searches for `dogchow`. Output the results in color.",
           "hints": [
             "The previous command was `./translate.sh kitty_ipsum_1.txt`",
             "Pipe the results of the previous command into `grep` so it searches for `dogchow`",
@@ -3141,7 +3141,7 @@
               "c21dd695c5ed9ac4821ebbc5e4e2f4b8eb7c4800"
             ]
           },
-          "content": "It's showing three places `catnip` was replaced with `dogchow`. To make sure you got them all, enter the previous command and search for `catnip` instead.",
+          "content": "It shows three instances where `catnip` was replaced with `dogchow`. To make sure you got them all, enter the previous command and search for `catnip` instead.",
           "hints": [
             "The previous command was `./translate.sh kitty_ipsum_1.txt | grep --color 'dogchow'`",
             "Replace `dogchow` with `catnip` in the previous command",
@@ -3370,7 +3370,7 @@
           },
           "content": "It worked, but `woofzer` doesn't sound quite right. Change your `sed` pattern that matched `meow` to match `meow|meowzer`. Add the flag to use extended regular expressions to the `sed` command so it recognizes the `|`.",
           "hints": [
-            "The last `sed` pattern in you scrip should be `s/meow|meowzer/woof/`",
+            "The last `sed` pattern in your script should be `s/meow|meowzer/woof/`",
             "And you should add the `-E` flag to the `sed` command",
             "Your `translate.sh` file should look like this:\n```sh\n#!/bin/bash\n\ncat $1 | sed -E 's/catnip/dogchow/g; s/cat/dog/g; s/meow|meowzer/woof/g'\n```"
           ]
@@ -3644,7 +3644,7 @@
             "Here's the example again: `diff <file_1> <file_2>`",
             "Don't forget the flag to show the colors",
             "It's the `--color` flag",
-            "You previosly entered `diff --color kitty_ipsum_1.txt doggy_ipsum_1.txt`",
+            "You previously entered `diff --color kitty_ipsum_1.txt doggy_ipsum_1.txt`",
             "Enter `diff --color kitty_ipsum_2.txt doggy_ipsum_2.txt` in the terminal"
           ]
         }
